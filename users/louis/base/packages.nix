@@ -9,6 +9,7 @@
     ytmdesktop
     klavaro
     scrcpy
+    fresh-editor
     vinegar
     nemo-with-extensions
     gimp
@@ -20,6 +21,7 @@
     fuse3
     fastfetch
     php
+    fresh-editor
     udiskie
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
   ]) ++ [
