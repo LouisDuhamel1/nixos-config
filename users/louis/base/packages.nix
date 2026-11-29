@@ -21,6 +21,7 @@
     fuse3
     fastfetch
     php
+    easyeffects
     fresh-editor
     udiskie
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
