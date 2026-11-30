@@ -38,4 +38,8 @@ fi
 notify_louis "Téléchargement et installation des MAJ..."
 nixos-rebuild switch --flake /home/louis/nixos-config
 
-notify_louis "Mise à jour terminée !"
+if ! make rebuild; then
+  notify_louis "Impossible d'appliquer la mise à jour vous avez des erreurs"
+else
+  notify_louis "Mise à jour terminée !"
+fi
