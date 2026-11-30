@@ -36,7 +36,6 @@ if ! runuser -u louis -- git diff --cached --quiet; then
 fi
 
 notify_louis "Téléchargement et installation des MAJ..."
-nixos-rebuild switch --flake /home/louis/nixos-config
 
 if ! nixos-rebuild switch --flake /home/louis/nixos-config; then
   notify_louis "Impossible d'appliquer la mise à jour vous avez des erreurs"
