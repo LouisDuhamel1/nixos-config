@@ -24,6 +24,7 @@
     easyeffects
     fresh-editor
     udiskie
+    virt-manager
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
   ]) ++ [
     inputs.freesmlauncher.packages.${pkgs.stdenv.hostPlatform.system}.default
