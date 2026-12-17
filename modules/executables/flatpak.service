@@ -1,0 +1,15 @@
+{ config, pkgs, ... }:
+
+{
+  # ... vos configurations habituelles (boot, réseau, utilisateurs, etc.) ...
+
+  # Vous ajoutez simplement ce bloc n'importe où entre les accolades :
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.sddm.enableGnomeKeyring = true;
+
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+  };
+}
+
