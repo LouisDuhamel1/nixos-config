@@ -22,6 +22,7 @@
     fastfetch
     php
     easyeffects
+    lmms
     fresh-editor
     udiskie
     virt-manager

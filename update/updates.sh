@@ -39,6 +39,8 @@ notify_louis "Téléchargement et installation des MAJ..."
 
 if ! nixos-rebuild switch --flake /home/louis/nixos-config; then
   notify_louis "Impossible d'appliquer la mise à jour" "Vous avez des erreurs à corriger dans votre config"
-else
-  notify_louis "Mise à jour terminée !"
+  detection=1
+elif detection=0; then
+  notify_louis "Mise à jour Terminée!"
 fi
+

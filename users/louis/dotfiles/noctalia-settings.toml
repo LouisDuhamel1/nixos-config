@@ -2,10 +2,10 @@ config_version = 20
 
 [audio]
 enable_overdrive = true
-sound_volume = 0.99999997764825821
+sound_volume = 0.9999999776482582
 
 [bar.default]
-background_opacity = 0.59999998658895493
+background_opacity = 0.5999999865889549
 capsule = true
 center = [ "notes", "clock", "clipboard" ]
 end = [ "tray", "group:g1", "screenshot", "session", "status", "media" ]
@@ -93,7 +93,7 @@ widget_order = [
     box_height = 128.0
     box_width = 256.0
     cx = 750.0
-    cy = 143.33332824707031
+    cy = 143.3333282470703
     output = "eDP-1"
     placement_height = 900.0
     placement_width = 1600.0
@@ -103,7 +103,7 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
         background = true
         background_color = "surface"
-        background_opacity = 0.80000000000000004
+        background_opacity = 0.8
         background_padding = 10
         background_radius = 12
         center_text = true
@@ -120,7 +120,7 @@ widget_order = [
     box_height = 128.0
     box_width = 128.0
     cx = 930.0
-    cy = 143.33332824707031
+    cy = 143.3333282470703
     output = "eDP-1"
     placement_height = 900.0
     placement_width = 1600.0
@@ -133,7 +133,7 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000004]
     box_height = 0.0
     box_width = 0.0
-    cx = 803.33331298828125
+    cx = 803.3333129882812
     cy = 250.0
     output = "eDP-1"
     placement_height = 900.0
@@ -154,7 +154,7 @@ widget_order = [
 
 [dock]
 active_monitor_only = true
-background_opacity = 0.59999998658895493
+background_opacity = 0.5999999865889549
 enabled = true
 pinned = [ "nemo", "Alacritty", "geany", "zen-beta" ]
 reserve_space = false
@@ -267,7 +267,7 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 256.0
     box_width = 832.0
-    cx = 800.00006103515625
+    cx = 800.0000610351562
     cy = 343.3333740234375
     output = "eDP-1"
     placement_height = 900.0
@@ -300,12 +300,12 @@ widget_order = [
         format = "{:%S}"
 
 [notification]
-background_opacity = 0.59999998658895493
+background_opacity = 0.5999999865889549
 keep_dismissed_in_history = false
 position = "top_center"
 
 [osd]
-background_opacity = 0.59999998658895493
+background_opacity = 0.5999999865889549
 
 [plugin_settings."avivbintangaringga/nix-monitor"]
 clean_command = "sudo nix profile wipe-history --profile /nix/var/nix/profiles/system --older-than 14d && sudo nix store gc"
