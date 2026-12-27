@@ -6,7 +6,6 @@
     btop
     xed-editor
     netflix
-    ytmdesktop
     klavaro
     scrcpy
     fresh-editor
