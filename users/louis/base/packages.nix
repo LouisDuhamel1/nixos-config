@@ -15,6 +15,7 @@
     libnotify
     android-tools
     ntfs3g
+    deezer-desktop
     inotify-tools
     lsof
     fuse3
